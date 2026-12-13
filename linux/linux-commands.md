@@ -74,3 +74,24 @@ For Ubuntu/Debian:
 ## 8. Practical Learning
 
 These commands are useful for Linux administration, server troubleshooting, cloud infrastructure management, and DevOps automation.
+
+## 9. File Management Examples
+
+### Create a directory
+mkdir devops-lab
+
+### Create a file
+touch notes.txt
+
+### Copy a file
+cp notes.txt backup.txt
+
+### Rename a file
+mv notes.txt linux-notes.txt
+
+### Remove a file
+rm backup.txt
+
+### Search for files
+find /var/log -name "*.log"
+
