@@ -57,3 +57,31 @@ Common troubleshooting steps include:
 ## 6. Practical Learning
 
 Understanding networking is important for troubleshooting connectivity issues, managing cloud infrastructure, configuring servers, and maintaining reliable DevOps environments.
+
+
+## 7. Practical Network Troubleshooting Commands
+
+### Check IP configuration
+ip addr
+
+### Display routing table
+ip route
+
+### Test connectivity to a gateway
+ping 192.168.1.1
+
+### Test DNS resolution
+nslookup google.com
+
+### Trace network path
+traceroute google.com
+
+### Check listening ports
+ss -tulnp
+
+### Test an HTTP endpoint
+curl -I https://example.com
+
+## 8. Practical Learning
+
+These commands help network and DevOps engineers diagnose IP addressing, routing, DNS, connectivity, and service availability issues.
