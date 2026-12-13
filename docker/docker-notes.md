@@ -54,3 +54,39 @@ EXPOSE 80
 ## 6. Practical Learning
 
 Docker is widely used in DevOps workflows for application packaging, deployment, testing, and microservices environments.
+
+
+
+
+## 7. Practical Docker Container Management
+
+### Run Nginx in detached mode
+docker run -d --name web-server -p 8080:80 nginx
+
+### List running containers
+docker ps
+
+### View container logs
+docker logs web-server
+
+### Access a running container
+docker exec -it web-server bash
+
+### Stop a container
+docker stop web-server
+
+### Start a stopped container
+docker start web-server
+
+### Remove a container
+docker rm -f web-server
+
+## 8. Docker Port Mapping
+
+The command:
+
+`docker run -d --name web-server -p 8080:80 nginx`
+
+Maps port 8080 on the host machine to port 80 inside the container.
+
+This allows users to access the Nginx web server through the host's port 8080.
