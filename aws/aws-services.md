@@ -50,3 +50,27 @@ Amazon Web Services (AWS) is a cloud computing platform that provides infrastruc
 ## 6. Practical Learning
 
 AWS services are essential for building, deploying, monitoring, securing, and managing cloud infrastructure in modern DevOps environments.
+
+## 7. Practical AWS CLI Examples
+
+### Check AWS CLI version
+aws --version
+
+### Verify AWS account identity
+aws sts get-caller-identity
+
+### List S3 buckets
+aws s3 ls
+
+### List EC2 instances
+aws ec2 describe-instances
+
+### List available AWS regions
+aws ec2 describe-regions --output table
+
+### List IAM users
+aws iam list-users
+
+## 8. AWS Infrastructure Management
+
+Cloud engineers use AWS CLI commands to automate infrastructure management, inspect cloud resources, retrieve account information, and integrate AWS services into DevOps workflows.
